@@ -5,7 +5,7 @@
 * This api is not fully functional.
 * Even though the recommendation is to **_You can run automated integration tests against your API using /integrationTest endpoint_**, I could not find a simple way to trigger maven fail-safe integration tests from an API.
 * I have considered using [maven invoker](https://maven.apache.org/shared/maven-invoker/usage.html), however this approach would be too complex/time consuming.
-* Since I could not find a simple solution to trigger automatically my integration tests I have done it by invoking api using `RestTemplate` which I dont find a satisfactory solution.
+* Since I could not find a simple solution to trigger automatically my integration tests invoking api using `RestTemplate` which I dont find a satisfactory solution.
 
 ### More unit and integration tests are needed
 
