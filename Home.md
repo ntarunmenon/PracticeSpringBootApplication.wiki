@@ -24,7 +24,7 @@
 
 ### Remove unwanted links from `status` endpoint
 
-* I have used actuator here since it should give me a health check on the data source out of the box. This would mean that the status api would give a meaningful response. The original approach I had in mind was to simply write a rest end point which will always return a healthy message.
+* I have used spring-boot-actuator  since it should give me a health check on the data source out of the box. This would mean that the status api would give a meaningful response. The original approach I had in mind was to simply write a rest end point which will always return a healthy message.
 * The introduction of actuator means that some endpoints which were not asked for have crept in which needs to be removed. Refer screen shot below.
 
  [[https://github.com/ntarunmenon/PracticeSpringBootApplication/blob/master/wiki/images/status.png]]
