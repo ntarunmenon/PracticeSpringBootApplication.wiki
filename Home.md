@@ -14,7 +14,7 @@
 
 ### For error status codes the example values are not being displayed properly. 
 
-* As seen in screen shot below the example values are not being displayed properly. 
+* As seen in screen shot below the example values in case of errors are not being displayed properly. 
 
 [[https://github.com/ntarunmenon/PracticeSpringBootApplication/blob/master/wiki/images/exampleValue.png]]
 
