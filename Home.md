@@ -16,5 +16,5 @@
 
 * As seen in screen shot below the example values are not being displayed properly. 
 
-![Image](https://drive.google.com/drive/folders/17W8gAx0VBsJXJns5Roh9tA4dA3HX2AVH?usp=sharing)
+[[wiki/images/exampleValue.png]]
 
