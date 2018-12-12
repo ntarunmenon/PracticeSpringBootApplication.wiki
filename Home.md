@@ -16,5 +16,8 @@
 
 * As seen in screen shot below the example values are not being displayed properly. 
 
-[[wiki/images/exampleValue.png]]
+[[https://github.com/ntarunmenon/PracticeSpringBootApplication/blob/master/wiki/images/exampleValue.png]]
 
+### Could Spring rest docs be a better alternative ?
+
+* I do not like the approach of having to document API error codes separately in an annotation and would have liked to explore if spring rest docs would have been a better alternative.
